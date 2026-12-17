@@ -1,0 +1,20 @@
+{
+  "name": "互动书屋展厅",
+  "short_name": "互动书屋",
+  "description": "3D 复古书屋展厅与双语典藏阅读器，自动加载 GitHub 仓库 books/ 目录中的所有书籍。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#131518",
+  "theme_color": "#131518",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
